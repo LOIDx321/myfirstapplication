@@ -1,0 +1,6 @@
+{
+  "name": "Web Debugger & Lighthouse Clone",
+  "description": "Real-time web auditing dashboard for Core Web Vitals, performance, accessibility, SEO, PWA checks, and resource waterfall analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
